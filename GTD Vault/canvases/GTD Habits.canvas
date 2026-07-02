@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"source-gtd","type":"file","file":"wiki/sources/Getting Things Done.md","x":0,"y":0,"width":400,"height":400},
+		{"id":"concept-habit-capture","type":"file","file":"wiki/concepts/The Capturing Habit.md","x":-500,"y":-400,"width":350,"height":350},
+		{"id":"concept-work-nature","type":"file","file":"wiki/concepts/The Three Fold Nature of Work.md","x":-500,"y":400,"width":400,"height":400},
+		{"id":"concept-framework","type":"file","file":"wiki/concepts/GTD Framework.md","x":500,"y":0,"width":400,"height":500},
+		{"id":"concept-outcome-focus","type":"file","file":"wiki/concepts/Outcome Focusing.md","x":1000,"y":-500,"width":400,"height":400},
+		{"id":"concept-action-decision","type":"file","file":"wiki/concepts/Next Action Decision.md","x":1000,"y":500,"width":400,"height":400},
+		{"id":"concept-projects-control","type":"file","file":"wiki/concepts/Getting Projects Under Control.md","x":1500,"y":-300,"width":400,"height":450},
+		{"id":"concept-clarify-flow","type":"file","file":"wiki/concepts/The Clarify Flowchart.md","x":1500,"y":300,"width":400,"height":500},
+		{"id":"concept-weekly-review","type":"file","file":"wiki/concepts/The Weekly Review.md","x":2000,"y":-400,"width":400,"height":450},
+		{"id":"concept-lists","type":"file","file":"wiki/concepts/Contexts and Lists.md","x":2000,"y":400,"width":400,"height":500},
+		{"id":"concept-reactive-planning","type":"file","file":"wiki/concepts/Reactive Planning Model.md","x":1500,"y":-700,"width":380,"height":320}
+	],
+	"edges":[
+		{"id":"edge-1","fromNode":"concept-habit-capture","fromSide":"right","toNode":"source-gtd","toSide":"left","label":"foundational habit"},
+		{"id":"edge-2","fromNode":"concept-work-nature","fromSide":"right","toNode":"source-gtd","toSide":"left","label":"theory of work"},
+		{"id":"edge-3","fromNode":"source-gtd","fromSide":"right","toNode":"concept-framework","toSide":"left"},
+		{"id":"edge-4","fromNode":"concept-framework","fromSide":"top","toNode":"concept-outcome-focus","toSide":"left","label":"what is 'done'?"},
+		{"id":"edge-5","fromNode":"concept-framework","fromSide":"bottom","toNode":"concept-action-decision","toSide":"left","label":"what is 'next'?"},
+		{"id":"edge-6","fromNode":"concept-outcome-focus","fromSide":"right","toNode":"concept-projects-control","toSide":"left"},
+		{"id":"edge-7","fromNode":"concept-action-decision","fromSide":"right","toNode":"concept-clarify-flow","toSide":"left"},
+		{"id":"edge-8","fromNode":"concept-projects-control","fromSide":"right","toNode":"concept-weekly-review","toSide":"left","label":"maintenance"},
+		{"id":"edge-9","fromNode":"concept-clarify-flow","fromSide":"right","toNode":"concept-lists","toSide":"left"},
+		{"id":"edge-10","fromNode":"concept-reactive-planning","fromSide":"bottom","toNode":"concept-weekly-review","toSide":"top","label":"what happens without"}
+	]
+}

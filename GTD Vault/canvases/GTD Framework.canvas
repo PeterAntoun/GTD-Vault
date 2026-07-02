@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"source-gtd","type":"file","file":"wiki/sources/Getting Things Done.md","x":0,"y":0,"width":400,"height":400},
+		{"id":"entity-allen","type":"file","file":"wiki/entities/David Allen.md","x":-500,"y":0,"width":300,"height":300},
+		{"id":"concept-framework","type":"file","file":"wiki/concepts/GTD Framework.md","x":500,"y":0,"width":400,"height":500},
+		{"id":"concept-stages","type":"file","file":"wiki/concepts/The Five Stages of Mastering Workflow.md","x":1000,"y":-300,"width":400,"height":500},
+		{"id":"concept-mind","type":"file","file":"wiki/concepts/Mind Like Water.md","x":1500,"y":0,"width":400,"height":400},
+		{"id":"concept-natural-planning","type":"file","file":"wiki/concepts/Natural Planning Model.md","x":500,"y":-600,"width":400,"height":450},
+		{"id":"concept-horizons","type":"file","file":"wiki/concepts/Horizons of Focus.md","x":500,"y":600,"width":400,"height":500},
+		{"id":"concept-weekly-review","type":"file","file":"wiki/concepts/The Weekly Review.md","x":1500,"y":-500,"width":400,"height":450},
+		{"id":"concept-clarify-flow","type":"file","file":"wiki/concepts/The Clarify Flowchart.md","x":1000,"y":300,"width":400,"height":500},
+		{"id":"concept-two-min","type":"file","file":"wiki/concepts/Two-Minute Rule.md","x":1500,"y":500,"width":350,"height":350},
+		{"id":"concept-lists","type":"file","file":"wiki/concepts/Contexts and Lists.md","x":2000,"y":300,"width":400,"height":500},
+		{"id":"concept-someday","type":"file","file":"wiki/concepts/Someday-Maybe.md","x":2500,"y":0,"width":350,"height":400},
+		{"id":"concept-reference","type":"file","file":"wiki/concepts/Reference System.md","x":2500,"y":600,"width":400,"height":450}
+	],
+	"edges":[
+		{"id":"edge-1","fromNode":"entity-allen","fromSide":"right","toNode":"source-gtd","toSide":"left","label":"authored"},
+		{"id":"edge-2","fromNode":"source-gtd","fromSide":"right","toNode":"concept-framework","toSide":"left","label":"defines"},
+		{"id":"edge-3","fromNode":"concept-framework","fromSide":"top","toNode":"concept-stages","toSide":"left","label":"operational core"},
+		{"id":"edge-4","fromNode":"concept-framework","fromSide":"right","toNode":"concept-mind","toSide":"left","label":"mental goal"},
+		{"id":"edge-5","fromNode":"concept-framework","fromSide":"top","toNode":"concept-natural-planning","toSide":"bottom","label":"project planning"},
+		{"id":"edge-6","fromNode":"concept-framework","fromSide":"bottom","toNode":"concept-horizons","toSide":"top","label":"vertical control"},
+		{"id":"edge-7","fromNode":"concept-stages","fromSide":"right","toNode":"concept-weekly-review","toSide":"left","label":"reflection phase"},
+		{"id":"edge-8","fromNode":"concept-stages","fromSide":"bottom","toNode":"concept-clarify-flow","toSide":"top","label":"clarification logic"},
+		{"id":"edge-9","fromNode":"concept-clarify-flow","fromSide":"right","toNode":"concept-two-min","toSide":"left"},
+		{"id":"edge-10","fromNode":"concept-clarify-flow","fromSide":"right","toNode":"concept-lists","toSide":"left","label":"organization"},
+		{"id":"edge-11","fromNode":"concept-lists","fromSide":"top","toNode":"concept-someday","toSide":"left"},
+		{"id":"edge-12","fromNode":"concept-lists","fromSide":"bottom","toNode":"concept-reference","toSide":"left"}
+	]
+}
